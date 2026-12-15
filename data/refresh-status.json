@@ -1,0 +1,40 @@
+{
+  "status": "partial",
+  "startedAt": "2026-12-15T14:30:36.427Z",
+  "finishedAt": "2026-12-15T14:30:36.897Z",
+  "lastSuccessAt": "2026-12-15T14:30:36.897Z",
+  "capturedAt": "2026-12-15T14:28:16.520Z",
+  "attemptDay": "2026-12-15",
+  "attemptsToday": 3,
+  "offers": 11482,
+  "attemptOffers": 11482,
+  "products": 10765,
+  "stores": [
+    {
+      "store": "continente",
+      "status": "ok",
+      "count": 5141,
+      "capturedAt": "2026-12-15T14:28:16.520Z"
+    },
+    {
+      "store": "pingo-doce",
+      "status": "ok",
+      "count": 2423,
+      "capturedAt": "2026-12-15T14:27:55.646Z"
+    },
+    {
+      "store": "auchan",
+      "status": "ok",
+      "count": 3849,
+      "capturedAt": "2026-12-15T14:28:06.958Z"
+    },
+    {
+      "store": "lidl",
+      "status": "partial",
+      "count": 69,
+      "capturedAt": "2026-12-15T14:26:30.472Z",
+      "error": "Recolha incompleta."
+    }
+  ],
+  "rejected": 0
+}

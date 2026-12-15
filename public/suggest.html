@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123f34">
+  <meta name="referrer" content="no-referrer">
+  <title>Sugerir um produto · Preço à Vista</title>
+  <link rel="icon" href="/assets/marca.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/suggest.css">
+  <script defer src="/suggest.js"></script>
+</head>
+<body>
+  <a class="skip" href="#suggest-product">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="/" class="brand" aria-label="Preço à Vista, página inicial"><img alt="" src="/assets/marca.svg" width="43" height="43"><span>Preço à <b>Vista</b></span></a>
+      <a href="/" class="nav-button" data-return aria-label="Voltar à pesquisa">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+        <span>Voltar<span class="back-more"> à pesquisa</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap suggestion">
+    <div class="suggestion-intro">
+      <p class="eyebrow">Sugerir um produto</p>
+      <h1>Que produto <em>falta?</em></h1>
+      <p class="lead">Diz-nos o que procuraste. Só mostramos um produto depois de confirmar a embalagem e o preço na loja.</p>
+      <img src="/suggest.svg" alt="" width="360" height="197">
+    </div>
+    <div class="suggestion-body">
+      <form id="suggest-form" action="/api/suggestions" method="post" autocomplete="off">
+        <div class="suggest-field">
+          <label for="suggest-product">Produto</label>
+          <input id="suggest-product" name="product" type="text" required maxlength="160" placeholder="Nome, marca e quantidade" enterkeyhint="next" aria-describedby="product-tip">
+          <p id="product-tip">Se souberes, indica o tamanho da embalagem.</p>
+        </div>
+        <div class="suggest-field">
+          <label for="suggest-store">Supermercado <span>(opcional)</span></label>
+          <select id="suggest-store" name="store">
+            <option value="">Sem preferência</option>
+            <option value="continente">Continente</option>
+            <option value="pingo-doce">Pingo Doce</option>
+            <option value="lidl">Lidl</option>
+            <option value="auchan">Auchan</option>
+          </select>
+        </div>
+        <div class="suggest-field">
+          <div class="note-label">
+            <label for="suggest-message">Mensagem <span>(opcional)</span></label>
+            <span id="character-count" aria-hidden="true">0 / 500</span>
+          </div>
+          <textarea id="suggest-message" name="message" rows="3" maxlength="500" placeholder="Mais detalhes sobre o produto ou a loja…" aria-describedby="privacy-tip"></textarea>
+          <p id="privacy-tip">Se a loja não estiver na lista, indica-a aqui. Não incluas dados pessoais.<span class="sr"> Máximo de 500 caracteres.</span></p>
+        </div>
+        <p id="suggest-error" role="alert" hidden></p>
+        <button id="submit-suggestion" type="submit" class="primary" disabled>
+          <b id="submit-label">Enviar sugestão</b>
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m3 10 18-7-7 18-3-8-8-3Zm8 3L21 3"/></svg>
+        </button>
+        <noscript>Ativa o JavaScript para enviares a sugestão.</noscript>
+      </form>
+      <section id="suggest-success" aria-labelledby="success-title" hidden>
+        <svg class="success-icon" width="56" height="56" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#d8f591"/><path d="m6.8 12.5 3.4 3.3 7-7.5" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg>
+        <h2 tabindex="-1" id="success-title">Sugestão recebida!</h2>
+        <p>A tua mensagem ficou guardada para revisão. Obrigado por ajudares a melhorar o Preço à Vista.</p>
+        <a class="primary" data-return href="/">Voltar à pesquisa</a>
+        <button type="button" class="text-button" id="another">Sugerir outro produto</button>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

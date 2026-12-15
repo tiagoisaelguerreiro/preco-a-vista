@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: preco-a-vista
+    runtime: docker
+    plan: free
+    region: frankfurt
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PRICE_CATALOG_URL
+        value: https://raw.githubusercontent.com/tiagoisaelguerreiro/preco-a-vista/main/data/catalog.json
+      - key: PRICE_STATUS_URL
+        value: https://raw.githubusercontent.com/tiagoisaelguerreiro/preco-a-vista/main/data/refresh-status.json

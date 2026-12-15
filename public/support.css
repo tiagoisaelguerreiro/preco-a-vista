@@ -1,0 +1,45 @@
+.support{
+  display:grid;grid-template-columns:1fr 1.05fr;
+  max-width:1024px;margin-block:clamp(26px,7vh,86px);
+  border:1px solid var(--line);border-radius:26px;
+  background:var(--white);box-shadow:var(--shadow);
+  overflow-wrap:anywhere;
+}
+.support-intro,.support-actions{padding:clamp(28px,4vw,48px);min-width:0}
+.support-intro{
+  display:flex;flex-direction:column;justify-content:center;
+  border-radius:25px 0 0 25px;
+  background:radial-gradient(ellipse at 87% 20%,#f1f8d3,transparent 58%),linear-gradient(112deg,#ddf3e7,#d5f1cf);
+}
+.support h1{max-width:none;margin-top:0;font-size:clamp(32px,3.8vw,46px)}
+.support a b{font-weight:800}
+.support p{margin-block:12px 0;color:#415f53;line-height:1.6;font-size:1rem}
+.support-intro img{width:min(100%,360px);height:auto;margin:28px auto 0}
+.support-actions{align-self:center}
+.support-actions section+section{padding-top:28px;border-top:1px solid var(--line);margin-top:28px}
+.support h2{display:flex;align-items:center;gap:12px;font-size:clamp(21px,2.1vw,25px);letter-spacing:-.04em}
+.support svg{stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.support h2 svg{color:var(--green);width:38px;height:38px;padding:8px;background:var(--mint);border-radius:12px}
+#donativo svg{color:#ac402c;background:#ffede1}
+.support a{min-height:48px;width:fit-content;max-width:100%;margin-top:19px;padding-block:10px;text-decoration:none}
+@media(max-width:800px){
+  .support{max-width:600px;grid-template-columns:1fr}
+  .support-intro{border-radius:25px 25px 0 0;display:grid;grid-template-columns:1fr 32%;align-items:center;column-gap:12px}
+  .support-intro img{margin:0;grid-column:2;grid-row:1/3}
+  .support-intro p{margin-top:8px}
+}
+@media(max-width:580px){
+  .support{margin-block:18px 30px}
+  .support-intro,.support-actions{padding:clamp(18px,5vw,28px)}
+  .support-intro{display:block}
+  .support-intro img{display:none}
+  .support-actions section+section{padding-top:22px;margin-top:22px}
+  .support p{font-size:.9375rem}
+  .support a{width:100%;padding-inline:10px}
+}
+@media(max-width:500px){.back-more{display:none}}
+@media(max-width:370px){
+  .support h1{font-size:28px}
+  .support h2{gap:8px;font-size:19px}
+  .support h2 svg{width:32px;height:32px;padding:6px;border-radius:10px}
+}

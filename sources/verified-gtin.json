@@ -1,0 +1,74 @@
+{
+  "continente:2627789": {
+    "name": "Bombons de Chocolate com Recheio de Creme e Avelã Ferrero Rocher",
+    "brand": "Ferrero Rocher",
+    "quantity": "200 g",
+    "url": "https://www.continente.pt/produto/bombons-de-chocolate-com-recheio-de-creme-e-avela-ferrero-rocher-2627789.html",
+    "ean": "8000500003787",
+    "verifiedAt": "2026-12-15T14:23:57.355Z"
+  },
+  "continente:2627792": {
+    "name": "Bombons de Chocolate com Recheio de Creme e Avelã Ferrero Rocher",
+    "brand": "Ferrero Rocher",
+    "quantity": "375 g",
+    "url": "https://www.continente.pt/produto/bombons-de-chocolate-com-recheio-de-creme-e-avela-ferrero-rocher-2627792.html",
+    "ean": "8000500167113",
+    "verifiedAt": "2026-12-15T14:23:58.319Z"
+  },
+  "continente:2627796": {
+    "name": "Bombons de Chocolate com Recheio Creme e Avelã Ferrero Rocher",
+    "brand": "Ferrero Rocher",
+    "quantity": "300 g",
+    "url": "https://www.continente.pt/produto/bombons-de-chocolate-com-recheio-creme-e-avela-ferrero-rocher-2627796.html",
+    "ean": "8000500009673",
+    "verifiedAt": "2026-12-15T14:23:59.122Z"
+  },
+  "auchan:75895": {
+    "name": "Bombons Ferrero Rocher Tipo 16",
+    "brand": "Ferrero Rocher",
+    "quantity": "200 g",
+    "url": "https://www.auchan.pt/pt/alimentacao/mercearia/chocolates-e-achocolatados/bombons-e-snacks/bombons-ferrero-rocher-tipo-16-200g/75895.html",
+    "ean": "8000500003787",
+    "verifiedAt": "2026-12-15T14:23:57.253Z"
+  },
+  "auchan:75897": {
+    "name": "Bombons Ferrero Rocher Tipo 30",
+    "brand": "Ferrero",
+    "quantity": "375 g",
+    "url": "https://www.auchan.pt/pt/alimentacao/mercearia/chocolates-e-achocolatados/bombons-e-snacks/bombons-ferrero-rocher-tipo-30-375g/75897.html",
+    "ean": "8000500032237",
+    "verifiedAt": "2026-12-15T14:23:58.153Z"
+  },
+  "auchan:75886": {
+    "name": "Bombons Ferrero Rocher Tipo 24",
+    "brand": "Ferrero",
+    "quantity": "300 g",
+    "url": "https://www.auchan.pt/pt/alimentacao/mercearia/chocolates-e-achocolatados/bombons-e-snacks/bombons-ferrero-rocher-tipo-24-300g/75886.html",
+    "ean": "8000500045565",
+    "verifiedAt": "2026-12-15T14:23:59.061Z"
+  },
+  "el-corte-ingles:B052020602312686": {
+    "name": "Rocher Bombons 24 unidades",
+    "brand": "Ferrero",
+    "quantity": "300 g",
+    "url": "https://www.elcorteingles.pt/supermercado/B052020602312686-ferrero-rocher-bombons-24-unidades-embalagem-300-g/",
+    "ean": "8000500009673",
+    "verifiedAt": "2026-12-15T16:14:12.646Z"
+  },
+  "el-corte-ingles:B052020602301150": {
+    "name": "Bombons Pack 16",
+    "brand": "Ferrero Rocher",
+    "quantity": "200 g",
+    "url": "https://www.elcorteingles.pt/supermercado/B052020602301150-ferrero-rocher-bombons-pack-16-embalagem-200-g/",
+    "ean": "8000500003787",
+    "verifiedAt": "2026-12-15T16:14:13.267Z"
+  },
+  "el-corte-ingles:B052020602312744": {
+    "name": "Rocher Bombons 30 unidades",
+    "brand": "Ferrero",
+    "quantity": "375 g",
+    "url": "https://www.elcorteingles.pt/supermercado/B052020602312744-ferrero-rocher-bombons-30-unidades-embalagem-375-g/",
+    "ean": "8000500167113",
+    "verifiedAt": "2026-12-15T16:14:14.563Z"
+  }
+}

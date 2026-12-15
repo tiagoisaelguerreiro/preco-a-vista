@@ -1,0 +1,78 @@
+.suggestion {
+  max-width: 970px;
+  margin-block: clamp(24px, 7vh, 84px);
+  display: grid;
+  grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  box-shadow: var(--shadow);
+  background: white;
+  --gutter: clamp(28px, 3.8vw, 46px);
+}
+.suggestion-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--gutter) var(--gutter) 20px;
+  border-radius: 25px 0 0 25px;
+  background: linear-gradient(140deg, #e1f3eb, #e7f6de 78%, #dcefd3);
+}
+.suggestion h1 {
+  font-size: clamp(37px, 4.3vw, 53px);
+  max-width: none;
+  margin: 14px 0 16px;
+  line-height: 1.09;
+}
+.suggestion .lead {
+  color: #355749;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+.suggestion-intro img {margin-top:auto; width:100%; height:auto}
+.suggestion-body {padding:var(--gutter); min-width:0; align-self:center}
+#suggest-form {display:grid; gap:20px; grid-template-columns:minmax(0,1fr)}
+.suggest-field {display:grid; grid-template-columns:minmax(0,1fr); gap:7px}
+.suggestion label {font-size:15px; font-weight:800; color:var(--forest)}
+.suggest-field label span, .suggest-field p, #character-count {
+  color:#51675d; font-size:13px; font-weight:550;
+}
+.note-label {display:flex; align-items:baseline; justify-content:space-between; gap:3px 8px; flex-wrap:wrap}
+#character-count {font-variant-numeric:tabular-nums; font-size:12px}
+.suggest-field input, .suggest-field select, .suggest-field textarea {
+  width: 100%; min-width: 0;
+  border: 1px solid #aebfb5; border-radius: 12px;
+  padding: 11px 14px; color: var(--ink);
+  font: inherit; background: white;
+}
+.suggest-field input, .suggest-field select {height:48px}
+.suggest-field select {appearance:auto; padding-inline:10px}
+.suggest-field textarea {resize:vertical; display:block; min-height:94px}
+.suggest-field textarea:focus-visible {outline:3px solid #197958; outline-offset:3px}
+.suggest-field ::placeholder {color:#586f64; opacity:1}
+.suggest-field [aria-invalid=true] {border-color:#a4331a}
+.suggest-field :disabled {opacity:.72}
+#suggest-error {color:#982a18; font-size:14px; font-weight:700}
+.suggestion .primary {min-height:50px; width:100%; text-decoration:none; text-align:center}
+.suggestion .primary b {font-weight:800}
+.suggestion .primary:disabled {background:#496658; cursor:wait}
+#suggest-success {display:grid; justify-items:start; gap:16px; color:var(--forest)}
+#suggest-success h2 {font-size:clamp(23px,3vw,30px); letter-spacing:-1px; line-height:1.28}
+#suggest-success p {line-height:1.6; margin-bottom:8px}
+#another {justify-self:center; min-height:44px}
+@media (max-width:760px) {
+  .suggestion {grid-template-columns:minmax(0,1fr); max-width:545px; margin-block:18px 30px; border-radius:20px; --gutter:clamp(18px,5vw,26px)}
+  .suggestion-intro {border-radius:19px 19px 0 0; padding:var(--gutter)}
+  .suggestion-intro img {display:none}
+  .suggestion h1 {font-size:clamp(29px,7vw,34px); margin:7px 0 10px}
+  .suggestion .lead {font-size:14px; line-height:1.45; margin:0}
+  #suggest-form {gap:16px}
+}
+@media (max-width:500px) {
+  .back-more {display:none}
+  .suggest-field input, .suggest-field select, .suggest-field textarea {padding:10px 11px}
+  .suggest-field label span, .suggest-field p {font-size:12px}
+}
+@media (max-width:350px) {
+  .suggestion {--gutter:15px}
+  .suggestion h1 {font-size:26px}
+}

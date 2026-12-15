@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="197" viewBox="0 0 360 197">
+  <defs>
+    <linearGradient id="paper" x2="0.8" y2="0.9"><stop stop-color="#fff"/><stop offset="1" stop-color="#e6f4ec"/></linearGradient>
+    <linearGradient id="envelope" x2=".7" y2=".95"><stop stop-color="#ffe29a"/><stop offset="1" stop-color="#f8b052"/></linearGradient>
+    <path id="shine" d="M0-12C1-3 3-1 12 0 3 1 1 3 0 12-1 3-3 1-12 0-3-1-1-3 0-12Z"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#d0edb5" d="M65 107C40 75 82 22 119 35c52 18 73-40 129 1 69 50 49 128-17 135L92 155c-23-8-38-30-27-48Z"/>
+    <ellipse cx="176" cy="170" rx="119" ry="12" fill="#9abfa4" opacity=".36"/>
+    <path d="M79 126C25 111 33 60 51 79c11 12-26 24-37-4m245 44c52 34 85-13 59-19-24-6-4 42 39 15" fill="none" stroke="#719f7b" stroke-width="2" stroke-dasharray="4 7"/>
+    <g transform="rotate(-8 162 95)">
+      <path d="m88 83 63-53a20 20 0 0 1 24 0l65 53v71H88Z" fill="#cf7d2e"/>
+      <rect x="102" y="46" width="124" height="99" rx="10" fill="url(#paper)"/>
+      <path d="M123 71h81m-81 17h57" stroke="#85b59e" stroke-width="7" fill="none"/>
+      <path d="m88 83 76 41 76-41v69a12 12 0 0 1-12 12H100a12 12 0 0 1-12-12Z" fill="#f3a448"/>
+      <path d="m90 157 65-48c6-4 12-4 18 0l65 48a12 12 0 0 1-10 7H100a12 12 0 0 1-10-7Z" fill="url(#envelope)"/>
+      <path d="m94 154 61-45c6-4 12-4 18 0l61 45" stroke="#ffdf91" stroke-width="3" fill="none"/>
+      <path d="M149 135c6 15 24 15 30 0" fill="none" stroke="#13513f" stroke-width="5"/>
+    </g>
+    <g transform="rotate(15 251 69)">
+      <path d="m233 47 10-19h32l10 19v70h-52Z" fill="url(#paper)"/>
+      <path d="M233 47h38v70h-38Z" fill="#f7fcfc"/>
+      <path d="M271 47h14v70h-14Z" fill="#abcacb"/>
+      <path d="M243 23h32v6h-32ZM233 47h38v9h-38Z" fill="#6ba6c2"/>
+      <path d="M271 47h14v9h-14Z" fill="#51809c"/>
+      <path d="M252 63c4 7 11 12 6 18a8 8 0 0 1-12-1c-4-7 3-11 6-17" fill="#5397ba"/>
+    </g>
+    <path d="M241 109c-6-16 4-23 13-27" fill="none" stroke="#865527" stroke-width="4"/>
+    <path d="M242 98c-16 0-25-10-26-21 17 2 23 10 26 21" fill="#20664b"/>
+    <path d="M240 104c-46-21-46 36-22 54 12 9 15 4 22 4 10 0 13 6 24-3 28-23 21-74-24-55Z" fill="#ed6044"/>
+    <path d="M211 127c0-11 4-16 13-16" stroke="#ffb07d" stroke-width="5" fill="none"/>
+    <use href="#shine" x="81" y="33" fill="#2d7854"/>
+    <use href="#shine" x="319" y="63" fill="#f3ac4e"/>
+    <use href="#shine" x="50" y="148" fill="#fff"/>
+  </g>
+</svg>

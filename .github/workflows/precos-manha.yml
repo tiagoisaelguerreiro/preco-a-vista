@@ -1,0 +1,44 @@
+name: Preços da manhã
+
+on:
+  schedule:
+    # 07:00 em Lisboa. No verão isso é 06:00 UTC; no inverno, 07:00 UTC.
+    # A outra hora sai logo se esse dia já estiver feito ou ainda não forem 07:00.
+    - cron: '0 6 * * *'
+    - cron: '5 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: precos-manha
+  cancel-in-progress: false
+
+jobs:
+  recolher:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Recolher preços
+        id: refresh
+        run: node scripts/morning.mjs
+        continue-on-error: true
+      - name: Guardar catálogo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/catalog.json data/refresh-status.json
+          if git diff --cached --quiet; then
+            echo "Sem alterações para guardar."
+          else
+            git commit -m "Atualiza os preços da manhã."
+            git push
+          fi
+      - name: Resultado da recolha
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1

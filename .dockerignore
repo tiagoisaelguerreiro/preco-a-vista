@@ -1,0 +1,9 @@
+.git
+.github
+qa
+data/release-backup-*
+data/suggestions
+data/*.log
+node_modules
+.env
+*.cmd

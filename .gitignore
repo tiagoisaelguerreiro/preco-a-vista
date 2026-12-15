@@ -1,0 +1,7 @@
+data/*.log
+data/*lock*
+data/suggestions/
+data/release-backup-*/
+node_modules/
+qa/output/
+.env
