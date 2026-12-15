@@ -26,8 +26,10 @@ jobs:
           node-version: 24
       - name: Recolher preços
         id: refresh
-        run: node scripts/morning.mjs
-        continue-on-error: true
+        run: |
+          set +e
+          node scripts/morning.mjs
+          echo "code=$?" >> "$GITHUB_OUTPUT"
       - name: Guardar catálogo
         run: |
           git config user.name "github-actions[bot]"
@@ -40,5 +42,5 @@ jobs:
             git push
           fi
       - name: Resultado da recolha
-        if: steps.refresh.outcome == 'failure'
+        if: steps.refresh.outputs.code == '1'
         run: exit 1
