@@ -1,14 +1,14 @@
 {
   "status": "partial",
-  "startedAt": "2026-12-15T14:30:36.427Z",
-  "finishedAt": "2026-12-15T14:30:36.897Z",
-  "lastSuccessAt": "2026-12-15T14:30:36.897Z",
-  "capturedAt": "2026-12-15T14:28:16.520Z",
+  "startedAt": "2026-12-15T17:52:20.973Z",
+  "finishedAt": "2026-12-15T17:58:32.127Z",
+  "lastSuccessAt": "2026-12-15T17:58:32.127Z",
+  "capturedAt": "2026-12-15T17:58:31.348Z",
   "attemptDay": "2026-12-15",
-  "attemptsToday": 3,
-  "offers": 11482,
-  "attemptOffers": 11482,
-  "products": 10765,
+  "attemptsToday": 4,
+  "offers": 11522,
+  "attemptOffers": 109,
+  "products": 10805,
   "stores": [
     {
       "store": "continente",
@@ -31,8 +31,8 @@
     {
       "store": "lidl",
       "status": "partial",
-      "count": 69,
-      "capturedAt": "2026-12-15T14:26:30.472Z",
+      "count": 109,
+      "capturedAt": "2026-12-15T17:58:31.339Z",
       "error": "Recolha incompleta."
     }
   ],
