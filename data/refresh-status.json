@@ -1,39 +1,66 @@
 {
   "status": "partial",
-  "startedAt": "2026-12-15T17:52:20.973Z",
-  "finishedAt": "2026-12-15T17:58:32.127Z",
-  "lastSuccessAt": "2026-12-15T17:58:32.127Z",
-  "capturedAt": "2026-12-15T17:58:31.348Z",
-  "attemptDay": "2026-12-15",
-  "attemptsToday": 4,
-  "offers": 11522,
-  "attemptOffers": 109,
-  "products": 10805,
+  "startedAt": "2026-12-16T16:48:01.254Z",
+  "finishedAt": "2026-12-16T16:53:38.323Z",
+  "lastSuccessAt": "2026-12-16T16:53:38.323Z",
+  "capturedAt": "2026-12-16T16:53:37.555Z",
+  "attemptDay": "2026-12-16",
+  "attemptsToday": 1,
+  "offers": 13280,
+  "attemptOffers": 13280,
+  "products": 12811,
   "stores": [
     {
       "store": "continente",
       "status": "ok",
-      "count": 5141,
-      "capturedAt": "2026-12-15T14:28:16.520Z"
+      "count": 5152,
+      "capturedAt": "2026-12-16T16:51:20.355Z"
     },
     {
       "store": "pingo-doce",
       "status": "ok",
       "count": 2423,
-      "capturedAt": "2026-12-15T14:27:55.646Z"
+      "capturedAt": "2026-12-16T16:51:15.987Z"
     },
     {
       "store": "auchan",
-      "status": "ok",
-      "count": 3849,
-      "capturedAt": "2026-12-15T14:28:06.958Z"
+      "status": "partial",
+      "count": 3857,
+      "capturedAt": "2026-12-16T16:51:17.752Z",
+      "error": "Recolha incompleta."
     },
     {
       "store": "lidl",
       "status": "partial",
       "count": 109,
-      "capturedAt": "2026-12-15T17:58:31.339Z",
+      "capturedAt": "2026-12-16T16:53:37.553Z",
       "error": "Recolha incompleta."
+    },
+    {
+      "store": "el-corte-ingles",
+      "status": "ok",
+      "count": 1669,
+      "capturedAt": "2026-12-16T16:50:06.510Z"
+    },
+    {
+      "store": "froiz",
+      "status": "error",
+      "count": 0,
+      "capturedAt": null,
+      "error": "Sem registos válidos nesta recolha."
+    },
+    {
+      "store": "celeiro",
+      "status": "error",
+      "count": 0,
+      "capturedAt": null,
+      "error": "Sem registos válidos nesta recolha."
+    },
+    {
+      "store": "aldi",
+      "status": "ok",
+      "count": 70,
+      "capturedAt": "2026-12-16T16:48:03.894Z"
     }
   ],
   "rejected": 0
