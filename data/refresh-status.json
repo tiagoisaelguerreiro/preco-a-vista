@@ -1,14 +1,14 @@
 {
   "status": "partial",
-  "startedAt": "2026-12-21T14:29:15.165Z",
-  "finishedAt": "2026-12-21T14:37:02.466Z",
-  "lastSuccessAt": "2026-12-21T14:37:02.466Z",
-  "capturedAt": "2026-12-21T14:37:00.977Z",
+  "startedAt": "2026-12-21T16:48:04.950Z",
+  "finishedAt": "2026-12-21T16:55:06.747Z",
+  "lastSuccessAt": "2026-12-21T16:55:06.747Z",
+  "capturedAt": "2026-12-21T16:55:05.928Z",
   "attemptDay": "2026-12-21",
-  "attemptsToday": 1,
-  "offers": 13259,
-  "attemptOffers": 13259,
-  "products": 14024,
+  "attemptsToday": 2,
+  "offers": 13270,
+  "attemptOffers": 5634,
+  "products": 14026,
   "stores": [
     {
       "store": "continente",
@@ -26,22 +26,21 @@
       "store": "auchan",
       "status": "partial",
       "count": 3851,
-      "capturedAt": "2026-12-21T14:32:39.764Z",
+      "capturedAt": "2026-12-21T16:51:28.348Z",
       "error": "Recolha incompleta."
     },
     {
       "store": "lidl",
       "status": "partial",
-      "count": 118,
-      "capturedAt": "2026-12-21T14:37:00.976Z",
+      "count": 117,
+      "capturedAt": "2026-12-21T16:55:04.182Z",
       "error": "Recolha incompleta."
     },
     {
       "store": "el-corte-ingles",
-      "status": "partial",
-      "count": 1654,
-      "capturedAt": "2026-12-21T14:31:19.066Z",
-      "error": "Recolha incompleta."
+      "status": "ok",
+      "count": 1666,
+      "capturedAt": "2026-12-21T16:50:04.799Z"
     },
     {
       "store": "froiz",
