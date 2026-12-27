@@ -1,13 +1,13 @@
 {
   "status": "partial",
-  "startedAt": "2026-12-27T12:46:59.765Z",
-  "finishedAt": "2026-12-27T12:54:50.617Z",
-  "lastSuccessAt": "2026-12-27T12:54:50.617Z",
-  "capturedAt": "2026-12-27T12:54:49.491Z",
+  "startedAt": "2026-12-27T14:25:21.866Z",
+  "finishedAt": "2026-12-27T14:33:08.226Z",
+  "lastSuccessAt": "2026-12-27T14:33:08.226Z",
+  "capturedAt": "2026-12-27T14:33:06.992Z",
   "attemptDay": "2026-12-27",
-  "attemptsToday": 1,
-  "offers": 8204,
-  "attemptOffers": 8204,
+  "attemptsToday": 2,
+  "offers": 8202,
+  "attemptOffers": 3944,
   "products": 14678,
   "stores": [
     {
@@ -27,14 +27,14 @@
       "store": "auchan",
       "status": "partial",
       "count": 3794,
-      "capturedAt": "2026-12-27T12:50:58.991Z",
+      "capturedAt": "2026-12-27T14:28:29.181Z",
       "error": "Recolha incompleta."
     },
     {
       "store": "lidl",
       "status": "partial",
-      "count": 152,
-      "capturedAt": "2026-12-27T12:54:49.489Z",
+      "count": 150,
+      "capturedAt": "2026-12-27T14:33:06.991Z",
       "error": "Recolha incompleta."
     },
     {
