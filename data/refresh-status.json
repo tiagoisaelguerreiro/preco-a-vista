@@ -1,14 +1,14 @@
 {
   "status": "partial",
-  "startedAt": "2026-12-30T14:59:16.461Z",
-  "finishedAt": "2026-12-30T15:05:44.091Z",
-  "lastSuccessAt": "2026-12-30T15:05:44.091Z",
-  "capturedAt": "2026-12-30T15:05:42.966Z",
-  "attemptDay": "2026-12-30",
-  "attemptsToday": 2,
-  "offers": 8165,
-  "attemptOffers": 3907,
-  "products": 15045,
+  "startedAt": "2026-12-31T13:59:26.891Z",
+  "finishedAt": "2026-12-31T14:05:15.520Z",
+  "lastSuccessAt": "2026-12-31T14:05:15.520Z",
+  "capturedAt": "2026-12-31T14:05:14.315Z",
+  "attemptDay": "2026-12-31",
+  "attemptsToday": 1,
+  "offers": 8159,
+  "attemptOffers": 8159,
+  "products": 15077,
   "stores": [
     {
       "store": "continente",
@@ -20,28 +20,28 @@
     {
       "store": "pingo-doce",
       "status": "ok",
-      "count": 2416,
-      "capturedAt": "2026-12-30T13:50:53.916Z"
+      "count": 2412,
+      "capturedAt": "2026-12-31T14:02:37.168Z"
     },
     {
       "store": "auchan",
       "status": "partial",
-      "count": 3797,
-      "capturedAt": "2026-12-30T15:02:23.857Z",
+      "count": 3794,
+      "capturedAt": "2026-12-31T14:02:48.058Z",
       "error": "Recolha incompleta."
     },
     {
       "store": "lidl",
       "status": "partial",
       "count": 110,
-      "capturedAt": "2026-12-30T15:05:42.223Z",
+      "capturedAt": "2026-12-31T14:05:14.314Z",
       "error": "Recolha incompleta."
     },
     {
       "store": "el-corte-ingles",
       "status": "ok",
-      "count": 1767,
-      "capturedAt": "2026-12-30T13:49:45.600Z"
+      "count": 1768,
+      "capturedAt": "2026-12-31T14:01:31.945Z"
     },
     {
       "store": "froiz",
@@ -61,7 +61,7 @@
       "store": "aldi",
       "status": "ok",
       "count": 75,
-      "capturedAt": "2026-12-30T13:47:46.228Z"
+      "capturedAt": "2026-12-31T13:59:27.862Z"
     }
   ],
   "rejected": 0
